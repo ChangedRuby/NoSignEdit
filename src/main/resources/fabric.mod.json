@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "no-sign-edit",
+  "version": "${version}",
+  "name": "NoSignEdit",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/no-sign-edit/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "org.nosignedit.noSignEdit.client.NoSignEditDataGenerator"
+    ],
+    "client": [
+      "org.nosignedit.noSignEdit.client.NoSignEditClient"
+    ],
+    "main": [
+      "org.nosignedit.noSignEdit.NoSignEdit"
+    ]
+  },
+  "mixins": [
+    "no-sign-edit.mixins.json",
+    {
+      "config": "no-sign-edit.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}

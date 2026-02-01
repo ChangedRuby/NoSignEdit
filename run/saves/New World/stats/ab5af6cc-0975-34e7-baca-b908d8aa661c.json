@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:oak_sign": 2,
+      "minecraft:dirt": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 215,
+      "minecraft:walk_one_cm": 213,
+      "minecraft:total_world_time": 3574,
+      "minecraft:play_time": 215,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 215
+    }
+  },
+  "DataVersion": 4671
+}

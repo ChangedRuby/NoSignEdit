@@ -1,0 +1,26 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "minecraft:oak_sign": 3,
+      "minecraft:warped_sign": 5,
+      "minecraft:glow_ink_sac": 1,
+      "minecraft:white_dye": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:oak_sign": 1
+    },
+    "minecraft:mined": {
+      "minecraft:oak_sign": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 691,
+      "minecraft:walk_one_cm": 726,
+      "minecraft:total_world_time": 731,
+      "minecraft:leave_game": 2,
+      "minecraft:play_time": 691,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 691
+    }
+  },
+  "DataVersion": 4671
+}

@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "org.nosignedit.noSignEdit.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbstractSignBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

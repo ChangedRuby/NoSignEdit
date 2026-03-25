@@ -7,7 +7,7 @@
   "authors": [],
   "contact": {},
   "license": "All-Rights-Reserved",
-  "icon": "assets/no-sign-edit/icon.png",
+  "icon": "assets/nosignedit-logo-400x400.png",
   "environment": "client",
   "entrypoints": {
     "fabric-datagen": [
